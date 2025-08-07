@@ -1,0 +1,1 @@
+This is my work for my Graphics class during the fall of 2024! We used a toolkit that was made by my professor to display the graphical elements of our code in XTerm, called "FPToolkit.c". This class was coded in C, and the labs were where I did the majority of my work. Enjoy!
